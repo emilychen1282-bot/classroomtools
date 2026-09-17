@@ -1,0 +1,6 @@
+{
+  "name": "班級點名抽籤與自動分組小幫手",
+  "description": "專為老師設計的班級管理工具，支援上傳 CSV 或貼上學生名單，提供伴隨動畫與音效的隨機抽籤（可選重複/不重複）以及視覺化自動分組功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
